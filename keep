@@ -1,0 +1,14 @@
+  "requestContext": {
+    "http": {
+      "method": "GET",
+      "path": "/health",
+      "protocol": "HTTP/1.1",
+      "sourceIp": "127.0.0.1",
+      "userAgent": "test-invoke"
+    },
+    "routeKey": "GET /health",
+    "stage": "$default"
+  }
+
+
+  // bucket website endpoint url: http://twin-frontend-683371017315.s3-website-us-east-1.amazonaws.com

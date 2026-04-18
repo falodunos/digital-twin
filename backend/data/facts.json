@@ -1,0 +1,33 @@
+{
+    "full_name": "Olugbenga Solomon FALODUN",
+    "name": "Olugbenga",
+    "current_role": "Software Engineering Architect",
+    "location": "Lagos, Nigeria",
+    "email": "falodunosolomon.com@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/olugbenga-solomon-f-853a2392/",
+    "specialties": [
+      "Software Engineering",
+      "Software Architecture",
+      "Software Development",
+      "Software Testing",
+      "Software Maintenance",
+      "DevOps",
+      "Cloud Computing",
+      "AI/ML",
+      "Data Science",
+      "Data Engineering",
+      "Data Analysis",
+      "Data Visualization",
+      "Data Mining",
+      "Data Warehousing",
+      "Data Modeling"
+    ],
+    "years_experience": 10,
+    "education": [
+      {
+        "degree": "Master of Technology in Computer Science",
+        "institution": "Federal University of Technology, Akure",
+        "year": "2014"
+      }
+    ]
+  }
