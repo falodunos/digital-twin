@@ -1,3 +1,13 @@
+# Role is created once (Day 5 OIDC bootstrap); not managed by this workspace after bootstrap.
+data "aws_iam_role" "github_actions" {
+  name = "github-actions-twin-deploy"
+}
+
+output "github_actions_role_arn" {
+  description = "ARN of the GitHub Actions deploy role (for repository secrets)"
+  value       = data.aws_iam_role.github_actions.arn
+}
+
 output "api_gateway_url" {
   description = "URL of the API Gateway"
   value       = aws_apigatewayv2_api.main.api_endpoint
